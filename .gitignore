@@ -1,0 +1,26 @@
+# Ambientes virtuais
+.venv/
+.venv-1/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.swp
+
+# Dados gerados pelo ETL
+stats/data/
+
+# Configurações locais
+.env
+.vscode/
+.idea/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
